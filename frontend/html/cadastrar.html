@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/cadastrar.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/cadastrar.js"defer></script>
+    <title>Sistema de entregas</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="../index.html">Principal</a>
+            <a href="./cadastrar.html">Cadastrar</a>
+            <a href="./listar.html">Listar</a>
+            <a href="./consultar.html">Consultar</a>
+            <a href="./apagar.html">Apagar</a>
+        </nav>
+    </header>
+    <main>
+        <article>
+            <h1>cadastro de entregas</h1>
+        </article>
+        <br>
+        <form>
+            <label for="carga">Carga</label><br>
+            <input type="text" id="carga"><br><br>
+
+            <label for="descCarga">Descrição da carga</label><br>
+            <input type="text" id="descCarga"><br><br>
+
+            <label for="peso">Peso(Kg)</label><br>
+            <input type="text" id="peso"><br><br>
+
+            <label for="distancia">Distancia(Km)</label><br>
+            <input type="text" id="distancia"><br><br>
+
+            <label for="prioridade">Prioridade</label><br>
+            <input type="text" id="prioridade"><br><br>
+
+            <button id="btn_cadastrar">Cadastrar</button>
+        </form>
+        <div id="resposta"></div>
+    </main>
+</body>
+</html>

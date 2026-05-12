@@ -1,0 +1,13 @@
+label, #resposta{
+    font-size: 1.20rem;
+    color: white;
+}
+
+input, button{
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-size: 1.20rem;
+    border-radius: 12px;
+    padding: 8px 16px;
+}
